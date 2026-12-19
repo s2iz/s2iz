@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" viewBox="0 0 1200 56" role="img" aria-labelledby="title desc">
+  <title id="title">Animated reaction divider</title>
+  <desc id="desc">A pulse of energy travels along a line through a rotating benzene ring.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#22d3ee"/>
+      <stop offset=".55" stop-color="#a78bfa"/>
+      <stop offset=".78" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="route" d="M30 28 H1170"/>
+  </defs>
+  <line x1="30" y1="28" x2="1170" y2="28" stroke="#1e293b" stroke-width="2"/>
+  <line x1="30" y1="28" x2="1170" y2="28" stroke="url(#g)" stroke-width="2.5" stroke-dasharray="12 16">
+    <animate attributeName="stroke-dashoffset" values="112;0" dur="3s" repeatCount="indefinite"/>
+  </line>
+  <circle r="5" fill="#67e8f9" filter="url(#glow)">
+    <animateMotion dur="4.6s" repeatCount="indefinite"><mpath href="#route"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="4.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="3.5" fill="#a78bfa" filter="url(#glow)">
+    <animateMotion dur="4.6s" begin="-2.3s" repeatCount="indefinite"><mpath href="#route"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="4.6s" begin="-2.3s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(600 28)">
+    <circle r="21" fill="#050b12" stroke="#164e63"/>
+    <polygon points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" fill="none" stroke="#67e8f9" stroke-width="2.4" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+    </polygon>
+    <circle r="3" fill="#a78bfa">
+      <animate attributeName="r" values="2.4;4.2;2.4" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
