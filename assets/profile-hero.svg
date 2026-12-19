@@ -1,193 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="110 0 980 392" role="img" aria-labelledby="title desc">
-  <title id="title">Abdelrahman</title>
-  <desc id="desc">A transparent animated profile header on one central axis. A benzene ring assembles above Abdelrahman's name, electrons orbit it, and one line types Discord and Telegram bots, backend automation, and chemistry times code.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" role="img" aria-labelledby="title desc">
+  <title id="title">Abdelrahman — lab notebook</title>
+  <desc id="desc">A transparent lab-notebook header. A small benzene ring with one orbiting electron sits in the margin beside Abdelrahman's name, his Special Chemistry studies at Tanta University in Alexandria, Egypt, and a typed line cycling through Discord and Telegram bots, backend automation, and chemistry times code.</desc>
   <defs>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#4f7f9b"/>
-      <stop offset=".52" stop-color="#27877f"/>
-      <stop offset="1" stop-color="#7b74ad"/>
-      <animate attributeName="x1" values="-.3;0;-.3" dur="9s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values=".7;1.3;.7" dur="9s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="lineGrad" gradientUnits="userSpaceOnUse" x1="430" y1="302" x2="770" y2="302">
-      <stop offset="0" stop-color="#27877f" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#27877f"/>
-      <stop offset="1" stop-color="#7b74ad" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="bondGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#27877f"/>
-      <stop offset=".55" stop-color="#5f7fb8"/>
-      <stop offset="1" stop-color="#7b74ad"/>
-    </linearGradient>
-    <clipPath id="nameClip">
-      <rect x="300" y="192" width="0" height="66">
-        <animate attributeName="width" values="0;0;600;600" keyTimes="0;.08;.62;1" dur="1.9s" fill="freeze"/>
-      </rect>
-    </clipPath>
     
-    <clipPath id="roleClip0">
-      <rect x="435" y="314" width="0" height="42">
-        <animate attributeName="width" values="0;0;14;29;43;57;72;86;100;115;129;143;158;172;187;201;215;230;244;258;273;287;301;316;330;330;316;301;287;273;258;244;230;215;201;187;172;158;143;129;115;100;86;72;57;43;29;14;0;0;0" keyTimes="0.00000;0.08065;0.08906;0.09264;0.09621;0.09979;0.10337;0.10694;0.11052;0.11410;0.11767;0.12125;0.12482;0.12840;0.13198;0.13555;0.13913;0.14271;0.14628;0.14986;0.15344;0.15701;0.16059;0.16417;0.16774;0.32419;0.33100;0.33296;0.33492;0.33689;0.33885;0.34081;0.34278;0.34474;0.34670;0.34867;0.35063;0.35259;0.35456;0.35652;0.35849;0.36045;0.36241;0.36438;0.36634;0.36830;0.37027;0.37223;0.37419;0.38710;1.00000" dur="12.4s" repeatCount="indefinite" calcMode="discrete"/>
-      </rect>
-    </clipPath>
-    <clipPath id="roleClip1">
-      <rect x="470" y="314" width="0" height="42">
-        <animate attributeName="width" values="0;0;14;29;43;58;72;87;101;116;130;144;159;173;188;202;217;231;246;260;260;246;231;217;202;188;173;159;144;130;116;101;87;72;58;43;29;14;0;0;0" keyTimes="0.00000;0.38710;0.39651;0.40108;0.40565;0.41022;0.41478;0.41935;0.42392;0.42849;0.43306;0.43763;0.44220;0.44677;0.45134;0.45591;0.46048;0.46505;0.46962;0.47419;0.63065;0.63799;0.64050;0.64301;0.64552;0.64803;0.65054;0.65305;0.65556;0.65806;0.66057;0.66308;0.66559;0.66810;0.67061;0.67312;0.67563;0.67814;0.68065;0.69355;1.00000" dur="12.4s" repeatCount="indefinite" calcMode="discrete"/>
-      </rect>
-    </clipPath>
-    <clipPath id="roleClip2">
-      <rect x="482" y="314" width="0" height="42">
-        <animate attributeName="width" values="0;0;15;29;44;59;73;88;103;118;132;147;162;176;191;206;220;235;235;220;206;191;176;162;147;132;118;103;88;73;59;44;29;15;0;0" keyTimes="0.00000;0.69355;0.70353;0.70867;0.71381;0.71895;0.72409;0.72923;0.73438;0.73952;0.74466;0.74980;0.75494;0.76008;0.76522;0.77036;0.77550;0.78065;0.93710;0.94476;0.94758;0.95040;0.95323;0.95605;0.95887;0.96169;0.96452;0.96734;0.97016;0.97298;0.97581;0.97863;0.98145;0.98427;0.98710;1.00000" dur="12.4s" repeatCount="indefinite" calcMode="discrete"/>
-      </rect>
-    </clipPath>
-    <path id="orbitA" d="M -142 0 A 142 42 0 1 1 142 0 A 142 42 0 1 1 -142 0"/>
-    <path id="orbitB" d="M -132 0 A 132 38 0 1 0 132 0 A 132 38 0 1 0 -132 0"/>
+    <clipPath id="role0"><rect x="258" y="196" width="0" height="40">
+      <animate attributeName="width" values="0;0;15;31;46;62;77;93;108;124;139;155;170;186;201;217;232;248;263;279;294;310;325;341;356;356;341;325;310;294;279;263;248;232;217;201;186;170;155;139;124;108;93;77;62;46;31;15;0;0;0" keyTimes="0.00000;0.07317;0.08095;0.08466;0.08837;0.09208;0.09579;0.09951;0.10322;0.10693;0.11064;0.11435;0.11806;0.12177;0.12549;0.12920;0.13291;0.13662;0.14033;0.14404;0.14776;0.15147;0.15518;0.15889;0.16260;0.31707;0.32552;0.32747;0.32941;0.33135;0.33330;0.33524;0.33719;0.33913;0.34107;0.34302;0.34496;0.34691;0.34885;0.35080;0.35274;0.35468;0.35663;0.35857;0.36052;0.36246;0.36440;0.36635;0.36829;0.38211;1.00000" dur="12.3s" repeatCount="indefinite" calcMode="discrete"/>
+    </rect></clipPath>
+    <clipPath id="role1"><rect x="258" y="196" width="0" height="40">
+      <animate attributeName="width" values="0;0;16;31;47;62;78;94;109;125;140;156;172;187;203;219;234;250;265;281;281;265;250;234;219;203;187;172;156;140;125;109;94;78;62;47;31;16;0;0;0" keyTimes="0.00000;0.38211;0.39092;0.39566;0.40041;0.40515;0.40989;0.41463;0.41938;0.42412;0.42886;0.43360;0.43835;0.44309;0.44783;0.45257;0.45732;0.46206;0.46680;0.47154;0.62602;0.63500;0.63749;0.63997;0.64246;0.64494;0.64743;0.64991;0.65239;0.65488;0.65736;0.65985;0.66233;0.66481;0.66730;0.66978;0.67227;0.67475;0.67724;0.69106;1.00000" dur="12.3s" repeatCount="indefinite" calcMode="discrete"/>
+    </rect></clipPath>
+    <clipPath id="role2"><rect x="258" y="196" width="0" height="40">
+      <animate attributeName="width" values="0;0;16;31;47;62;78;94;109;125;141;156;172;188;203;219;234;250;250;234;219;203;188;172;156;141;125;109;94;78;62;47;31;16;0;0" keyTimes="0.00000;0.69106;0.70046;0.70579;0.71113;0.71646;0.72180;0.72713;0.73247;0.73780;0.74314;0.74848;0.75381;0.75915;0.76448;0.76982;0.77515;0.78049;0.93496;0.94426;0.94705;0.94985;0.95264;0.95544;0.95823;0.96103;0.96382;0.96662;0.96941;0.97221;0.97500;0.97779;0.98059;0.98338;0.98618;1.00000" dur="12.3s" repeatCount="indefinite" calcMode="discrete"/>
+    </rect></clipPath>
+    <path id="orbit" d="M -62 0 A 62 22 0 1 1 62 0 A 62 22 0 1 1 -62 0"/>
     <style>
-      text { font-family: Inter, Segoe UI, Helvetica Neue, Arial, sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; }
-      .name { font-size: 58px; font-weight: 800; letter-spacing: -.8px; fill: url(#nameGrad); }
-      .identity { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 14px; font-weight: 600; letter-spacing: 2.2px; fill: #68798c; }
-      .typing { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 23px; font-weight: 650; fill: #526579; }
-      .particle { animation: float 6s ease-in-out infinite; }
+      text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; }
+      .kicker { font-size: 14px; font-weight: 650; letter-spacing: 2.4px; fill: #66788c; }
+      .name { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif; font-size: 56px; font-weight: 780; letter-spacing: -1.4px; fill: #4d5f72; }
+      .identity { font-size: 17px; font-weight: 600; fill: #66788c; }
+      .prompt { font-size: 22px; font-weight: 700; fill: #238276; }
+      .typing { font-size: 22px; font-weight: 650; fill: #4d5f72; }
+      .note { font-size: 15px; fill: #66788c; }
       .cursor { animation: blink 1.1s steps(1) infinite; }
-      @keyframes float { 0%,100% { transform: translateY(0); opacity:.28; } 50% { transform: translateY(-6px); opacity:.58; } }
-      @keyframes blink { 0%,48% { opacity:.9; } 49%,100% { opacity:0; } }
+      @keyframes blink { 0%,48% { opacity:.92; } 49%,100% { opacity:0; } }
     </style>
   </defs>
 
-  <circle cx="360" cy="74" r="1.6" fill="#27877f" opacity=".5" class="particle" style="animation-delay:0s"/>
-<circle cx="840" cy="74" r="1.6" fill="#7b74ad" opacity=".5" class="particle" style="animation-delay:-1.6s"/>
-<circle cx="430" cy="158" r="1.4" fill="#5b9a72" opacity=".5" class="particle" style="animation-delay:-2.4s"/>
-<circle cx="770" cy="158" r="1.4" fill="#5f7fb8" opacity=".5" class="particle" style="animation-delay:-.8s"/>
-<circle cx="300" cy="250" r="1.3" fill="#7b74ad" opacity=".5" class="particle" style="animation-delay:-3s"/>
-<circle cx="900" cy="250" r="1.3" fill="#27877f" opacity=".5" class="particle" style="animation-delay:-1.2s"/>
+  <!-- Notebook margin and ruled lines; the background itself stays transparent. -->
+  <circle cx="42" cy="70" r="7" fill="none" stroke="#93a1b1" stroke-width="1.2" opacity=".55"/>
+<circle cx="42" cy="166" r="7" fill="none" stroke="#93a1b1" stroke-width="1.2" opacity=".55"/>
+<circle cx="42" cy="262" r="7" fill="none" stroke="#93a1b1" stroke-width="1.2" opacity=".55"/>
+  <line x1="76" y1="24" x2="76" y2="336" stroke="#a86478" stroke-width="1.4" opacity=".42"/>
+  <line x1="92" y1="58" x2="820" y2="58" stroke="#9fb0c0" stroke-width="1" opacity=".22"/>
+<line x1="92" y1="106" x2="820" y2="106" stroke="#9fb0c0" stroke-width="1" opacity=".22"/>
+<line x1="92" y1="154" x2="820" y2="154" stroke="#9fb0c0" stroke-width="1" opacity=".22"/>
+<line x1="92" y1="202" x2="820" y2="202" stroke="#9fb0c0" stroke-width="1" opacity=".22"/>
+<line x1="92" y1="250" x2="820" y2="250" stroke="#9fb0c0" stroke-width="1" opacity=".22"/>
+<line x1="92" y1="298" x2="820" y2="298" stroke="#9fb0c0" stroke-width="1" opacity=".22"/>
 
-  <!-- One central scene: molecule, connector, name, identity, typing. -->
-  <g>
-    <circle cx="600" cy="108" r="82" fill="none" stroke="#8a97a8" stroke-width="1" stroke-dasharray="2 10" opacity=".34">
-      <animateTransform attributeName="transform" type="rotate" from="0 600 108" to="360 600 108" dur="38s" repeatCount="indefinite"/>
-    </circle>
+  <text x="104" y="48" class="kicker">LAB NOTES · 01</text>
+  <text x="820" y="48" class="kicker" text-anchor="end">ALEXANDRIA, EG</text>
 
-    <g transform="translate(600 108) rotate(-22)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.3;.68;1" dur="1.9s" fill="freeze"/>
-      <use href="#orbitA" fill="none" stroke="#27877f" stroke-width="1.1" stroke-dasharray="6 9" opacity=".45">
-        <animate attributeName="stroke-dashoffset" values="60;0" dur="4.8s" repeatCount="indefinite"/>
+  <!-- Small molecule in the margin, tied to the name by one ruled line. -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1" keyTimes="0;.28;1" dur="1.4s" fill="freeze"/>
+    <g transform="translate(150 118) rotate(-18)">
+      <use href="#orbit" fill="none" stroke="#238276" stroke-width="1.1" stroke-dasharray="5 8" opacity=".42">
+        <animate attributeName="stroke-dashoffset" values="52;0" dur="5s" repeatCount="indefinite"/>
       </use>
-      <circle r="4" fill="#27877f">
-        <animateMotion dur="6.8s" repeatCount="indefinite"><mpath href="#orbitA"/></animateMotion>
-      </circle>
-      <circle r="2.7" fill="#ad687c">
-        <animateMotion dur="6.8s" begin="-3.4s" repeatCount="indefinite"><mpath href="#orbitA"/></animateMotion>
+      <circle r="3.6" fill="#238276">
+        <animateMotion dur="7s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion>
       </circle>
     </g>
-    <g transform="translate(600 108) rotate(27)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.38;.76;1" dur="1.9s" fill="freeze"/>
-      <use href="#orbitB" fill="none" stroke="#7b74ad" stroke-width="1.1" stroke-dasharray="5 10" opacity=".4">
-        <animate attributeName="stroke-dashoffset" values="0;60" dur="5.4s" repeatCount="indefinite"/>
-      </use>
-      <circle r="3.6" fill="#7b74ad">
-        <animateMotion dur="8.2s" repeatCount="indefinite"><mpath href="#orbitB"/></animateMotion>
-      </circle>
-      <circle r="2.5" fill="#5b9a72">
-        <animateMotion dur="8.2s" begin="-4.1s" repeatCount="indefinite"><mpath href="#orbitB"/></animateMotion>
-      </circle>
-    </g>
-
-    <g>
-      <animateTransform attributeName="transform" type="rotate" values="-1.2 600 108;1.2 600 108;-1.2 600 108" dur="11s" repeatCount="indefinite"/>
-      <polygon points="600.0,54.0 646.8,81.0 646.8,135.0 600.0,162.0 553.2,135.0 553.2,81.0" fill="none" stroke="url(#bondGrad)" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="324" stroke-dashoffset="324">
-        <animate attributeName="stroke-dashoffset" values="324;324;0;0" keyTimes="0;.08;.68;1" dur="1.9s" fill="freeze"/>
-      </polygon>
-      <circle cx="600" cy="108" r="29" fill="none" stroke="#27877f" stroke-width="1.4" stroke-dasharray="12 9" opacity=".48">
-        <animateTransform attributeName="transform" type="rotate" from="0 600 108" to="-360 600 108" dur="19s" repeatCount="indefinite"/>
-      </circle>
-      
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.140;0.340;1" dur="1.9s" fill="freeze"/>
-          <circle cx="600.0" cy="54.0" r="7" fill="#27877f" opacity=".07">
-            <animate attributeName="r" values="6;8.5;6" dur="3.8s" begin="0.00s" repeatCount="indefinite"/>
-          </circle>
-          <circle cx="600.0" cy="54.0" r="4.2" fill="none" stroke="#27877f" stroke-width="1.7"/>
-          <circle cx="600.0" cy="54.0" r="1.5" fill="#27877f"/>
-        </g>
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.190;0.390;1" dur="1.9s" fill="freeze"/>
-          <circle cx="646.8" cy="81.0" r="7" fill="#7b74ad" opacity=".07">
-            <animate attributeName="r" values="6;8.5;6" dur="3.8s" begin="-0.45s" repeatCount="indefinite"/>
-          </circle>
-          <circle cx="646.8" cy="81.0" r="4.2" fill="none" stroke="#7b74ad" stroke-width="1.7"/>
-          <circle cx="646.8" cy="81.0" r="1.5" fill="#7b74ad"/>
-        </g>
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.240;0.440;1" dur="1.9s" fill="freeze"/>
-          <circle cx="646.8" cy="135.0" r="7" fill="#5b9a72" opacity=".07">
-            <animate attributeName="r" values="6;8.5;6" dur="3.8s" begin="-0.90s" repeatCount="indefinite"/>
-          </circle>
-          <circle cx="646.8" cy="135.0" r="4.2" fill="none" stroke="#5b9a72" stroke-width="1.7"/>
-          <circle cx="646.8" cy="135.0" r="1.5" fill="#5b9a72"/>
-        </g>
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.290;0.490;1" dur="1.9s" fill="freeze"/>
-          <circle cx="600.0" cy="162.0" r="7" fill="#ad687c" opacity=".07">
-            <animate attributeName="r" values="6;8.5;6" dur="3.8s" begin="-1.35s" repeatCount="indefinite"/>
-          </circle>
-          <circle cx="600.0" cy="162.0" r="4.2" fill="none" stroke="#ad687c" stroke-width="1.7"/>
-          <circle cx="600.0" cy="162.0" r="1.5" fill="#ad687c"/>
-        </g>
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.340;0.540;1" dur="1.9s" fill="freeze"/>
-          <circle cx="553.2" cy="135.0" r="7" fill="#5f7fb8" opacity=".07">
-            <animate attributeName="r" values="6;8.5;6" dur="3.8s" begin="-1.80s" repeatCount="indefinite"/>
-          </circle>
-          <circle cx="553.2" cy="135.0" r="4.2" fill="none" stroke="#5f7fb8" stroke-width="1.7"/>
-          <circle cx="553.2" cy="135.0" r="1.5" fill="#5f7fb8"/>
-        </g>
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.390;0.590;1" dur="1.9s" fill="freeze"/>
-          <circle cx="553.2" cy="81.0" r="7" fill="#7b74ad" opacity=".07">
-            <animate attributeName="r" values="6;8.5;6" dur="3.8s" begin="-2.25s" repeatCount="indefinite"/>
-          </circle>
-          <circle cx="553.2" cy="81.0" r="4.2" fill="none" stroke="#7b74ad" stroke-width="1.7"/>
-          <circle cx="553.2" cy="81.0" r="1.5" fill="#7b74ad"/>
-        </g>
-    </g>
-
-    <circle cx="600" cy="108" r="20" fill="none" stroke="#27877f" stroke-width="1.3" opacity=".48">
-      <animate attributeName="r" values="19;21.5;19" dur="4.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values=".34;.54;.34" dur="4.4s" repeatCount="indefinite"/>
+    <polygon points="150.0,79.0 183.8,98.5 183.8,137.5 150.0,157.0 116.2,137.5 116.2,98.5" fill="none" stroke="#238276" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="234" stroke-dashoffset="234">
+      <animate attributeName="stroke-dashoffset" values="234;0;0" keyTimes="0;.58;1" dur="1.4s" fill="freeze"/>
+    </polygon>
+    <circle cx="150" cy="118" r="19" fill="none" stroke="#5d7cae" stroke-width="1.2" stroke-dasharray="8 7" opacity=".55">
+      <animateTransform attributeName="transform" type="rotate" from="0 150 118" to="360 150 118" dur="18s" repeatCount="indefinite"/>
     </circle>
-    <text x="600" y="115" text-anchor="middle" class="mono" font-size="15" font-weight="750" fill="#5f7fb8">&lt;/&gt;</text>
-
-    <line x1="600" y1="168" x2="600" y2="194" stroke="#27877f" stroke-width="1.4" stroke-dasharray="3 5" opacity="0">
-      <animate attributeName="opacity" values="0;0;.72;.72" keyTimes="0;.42;.72;1" dur="1.9s" fill="freeze"/>
-      <animate attributeName="stroke-dashoffset" values="16;0" dur="2.6s" repeatCount="indefinite"/>
-    </line>
-    <circle cx="600" cy="181" r="2.6" fill="#27877f" opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.5;.78;1" dur="1.9s" fill="freeze"/>
-      <animate attributeName="cy" values="170;192;170" dur="3.8s" repeatCount="indefinite"/>
+    <circle cx="150.0" cy="79.0" r="3.2" fill="none" stroke="#238276" stroke-width="1.5"/>
+<circle cx="183.8" cy="98.5" r="3.2" fill="none" stroke="#5d7cae" stroke-width="1.5"/>
+<circle cx="183.8" cy="137.5" r="3.2" fill="none" stroke="#238276" stroke-width="1.5"/>
+<circle cx="150.0" cy="157.0" r="3.2" fill="none" stroke="#5d7cae" stroke-width="1.5"/>
+<circle cx="116.2" cy="137.5" r="3.2" fill="none" stroke="#238276" stroke-width="1.5"/>
+<circle cx="116.2" cy="98.5" r="3.2" fill="none" stroke="#5d7cae" stroke-width="1.5"/>
+    <circle cx="150" cy="118" r="2.6" fill="#9a7a35">
+      <animate attributeName="r" values="2.2;3.4;2.2" dur="3.6s" repeatCount="indefinite"/>
     </circle>
   </g>
-
-  <text x="600" y="244" text-anchor="middle" class="name" clip-path="url(#nameClip)">ABDELRAHMAN</text>
-
-  <text x="600" y="280" text-anchor="middle" class="identity" opacity="0">
-    SPECIAL CHEMISTRY · TANTA UNIVERSITY · ALEXANDRIA, EGYPT
-    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.4;.72;1" dur="1.9s" fill="freeze"/>
-  </text>
-
-  <line x1="430" y1="302" x2="770" y2="302" stroke="url(#lineGrad)" stroke-width="1.5" stroke-dasharray="340" stroke-dashoffset="340">
-    <animate attributeName="stroke-dashoffset" values="340;340;0;0" keyTimes="0;.34;.84;1" dur="1.9s" fill="freeze"/>
-  </line>
 
   <g opacity="0">
-    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.46;.74;1" dur="1.9s" fill="freeze"/>
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.18;.5;1" dur="1.4s" fill="freeze"/>
+    <text x="224" y="126" class="name">Abdelrahman</text>
+    <text x="228" y="162" class="identity">Special Chemistry · Tanta University</text>
+  </g>
+
+  <line x1="228" y1="184" x2="820" y2="184" stroke="#93a1b1" stroke-width="1" opacity=".45"/>
+
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.42;.68;1" dur="1.4s" fill="freeze"/>
+    <text x="228" y="226" class="prompt">&gt;</text>
+    <text x="258" y="226" class="typing" textLength="356" lengthAdjust="spacingAndGlyphs" clip-path="url(#role0)">Discord &amp; Telegram bots</text>
+    <text x="258" y="226" class="typing" textLength="281" lengthAdjust="spacingAndGlyphs" clip-path="url(#role1)">backend automation</text>
+    <text x="258" y="226" class="typing" textLength="250" lengthAdjust="spacingAndGlyphs" clip-path="url(#role2)">chemistry × code</text>
     
-    <text x="435" y="346" class="typing" textLength="330" lengthAdjust="spacingAndGlyphs" clip-path="url(#roleClip0)">Discord &amp; Telegram bots</text>
-    <text x="470" y="346" class="typing" textLength="260" lengthAdjust="spacingAndGlyphs" clip-path="url(#roleClip1)">backend automation</text>
-    <text x="482" y="346" class="typing" textLength="235" lengthAdjust="spacingAndGlyphs" clip-path="url(#roleClip2)">chemistry × code</text>
-    
-    <rect x="0" y="321" width="8" height="27" rx="2" fill="#27877f" class="cursor">
-      <animateTransform attributeName="transform" type="translate" values="600 0;439 0;453 0;468 0;482 0;496 0;511 0;525 0;539 0;554 0;568 0;582 0;597 0;611 0;626 0;640 0;654 0;669 0;683 0;697 0;712 0;726 0;740 0;755 0;769 0;769 0;755 0;740 0;726 0;712 0;697 0;683 0;669 0;654 0;640 0;626 0;611 0;597 0;582 0;568 0;554 0;539 0;525 0;511 0;496 0;482 0;468 0;453 0;439 0;474 0;488 0;503 0;517 0;532 0;546 0;561 0;575 0;590 0;604 0;618 0;633 0;647 0;662 0;676 0;691 0;705 0;720 0;734 0;734 0;720 0;705 0;691 0;676 0;662 0;647 0;633 0;618 0;604 0;590 0;575 0;561 0;546 0;532 0;517 0;503 0;488 0;474 0;486 0;502 0;516 0;530 0;546 0;560 0;574 0;590 0;604 0;618 0;634 0;648 0;662 0;678 0;692 0;706 0;722 0;722 0;706 0;692 0;678 0;662 0;648 0;634 0;618 0;604 0;590 0;574 0;560 0;546 0;530 0;516 0;502 0;486 0;600 0" keyTimes="0.00000;0.08065;0.08906;0.09264;0.09621;0.09979;0.10337;0.10694;0.11052;0.11410;0.11767;0.12125;0.12482;0.12840;0.13198;0.13555;0.13913;0.14271;0.14628;0.14986;0.15344;0.15701;0.16059;0.16417;0.16774;0.32419;0.33100;0.33296;0.33492;0.33689;0.33885;0.34081;0.34278;0.34474;0.34670;0.34867;0.35063;0.35259;0.35456;0.35652;0.35849;0.36045;0.36241;0.36438;0.36634;0.36830;0.37027;0.37223;0.37419;0.38710;0.39651;0.40108;0.40565;0.41022;0.41478;0.41935;0.42392;0.42849;0.43306;0.43763;0.44220;0.44677;0.45134;0.45591;0.46048;0.46505;0.46962;0.47419;0.63065;0.63799;0.64050;0.64301;0.64552;0.64803;0.65054;0.65305;0.65556;0.65806;0.66057;0.66308;0.66559;0.66810;0.67061;0.67312;0.67563;0.67814;0.68065;0.69355;0.70353;0.70867;0.71381;0.71895;0.72409;0.72923;0.73438;0.73952;0.74466;0.74980;0.75494;0.76008;0.76522;0.77036;0.77550;0.78065;0.93710;0.94476;0.94758;0.95040;0.95323;0.95605;0.95887;0.96169;0.96452;0.96734;0.97016;0.97298;0.97581;0.97863;0.98145;0.98427;0.98710;1.00000" dur="12.4s" repeatCount="indefinite" calcMode="discrete"/>
+    <rect x="0" y="203" width="7" height="25" rx="1.5" fill="#238276" class="cursor">
+      <animateTransform attributeName="transform" type="translate" values="258 0;261 0;276 0;292 0;307 0;323 0;338 0;354 0;369 0;385 0;400 0;416 0;431 0;447 0;462 0;478 0;493 0;509 0;524 0;540 0;555 0;571 0;586 0;602 0;617 0;617 0;602 0;586 0;571 0;555 0;540 0;524 0;509 0;493 0;478 0;462 0;447 0;431 0;416 0;400 0;385 0;369 0;354 0;338 0;323 0;307 0;292 0;276 0;261 0;261 0;277 0;292 0;308 0;323 0;339 0;355 0;370 0;386 0;401 0;417 0;433 0;448 0;464 0;480 0;495 0;511 0;526 0;542 0;542 0;526 0;511 0;495 0;480 0;464 0;448 0;433 0;417 0;401 0;386 0;370 0;355 0;339 0;323 0;308 0;292 0;277 0;261 0;261 0;277 0;292 0;308 0;323 0;339 0;355 0;370 0;386 0;402 0;417 0;433 0;449 0;464 0;480 0;495 0;511 0;511 0;495 0;480 0;464 0;449 0;433 0;417 0;402 0;386 0;370 0;355 0;339 0;323 0;308 0;292 0;277 0;261 0;258 0" keyTimes="0.00000;0.07317;0.08095;0.08466;0.08837;0.09208;0.09579;0.09951;0.10322;0.10693;0.11064;0.11435;0.11806;0.12177;0.12549;0.12920;0.13291;0.13662;0.14033;0.14404;0.14776;0.15147;0.15518;0.15889;0.16260;0.31707;0.32552;0.32747;0.32941;0.33135;0.33330;0.33524;0.33719;0.33913;0.34107;0.34302;0.34496;0.34691;0.34885;0.35080;0.35274;0.35468;0.35663;0.35857;0.36052;0.36246;0.36440;0.36635;0.36829;0.38211;0.39092;0.39566;0.40041;0.40515;0.40989;0.41463;0.41938;0.42412;0.42886;0.43360;0.43835;0.44309;0.44783;0.45257;0.45732;0.46206;0.46680;0.47154;0.62602;0.63500;0.63749;0.63997;0.64246;0.64494;0.64743;0.64991;0.65239;0.65488;0.65736;0.65985;0.66233;0.66481;0.66730;0.66978;0.67227;0.67475;0.67724;0.69106;0.70046;0.70579;0.71113;0.71646;0.72180;0.72713;0.73247;0.73780;0.74314;0.74848;0.75381;0.75915;0.76448;0.76982;0.77515;0.78049;0.93496;0.94426;0.94705;0.94985;0.95264;0.95544;0.95823;0.96103;0.96382;0.96662;0.96941;0.97221;0.97500;0.97779;0.98059;0.98338;0.98618;1.00000" dur="12.3s" repeatCount="indefinite" calcMode="discrete"/>
     </rect>
   </g>
+
+  <text x="228" y="278" class="note" opacity="0">
+    building with Python &amp; Node.js
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.55;.82;1" dur="1.4s" fill="freeze"/>
+  </text>
+  <circle cx="820" cy="272" r="3" fill="#238276" opacity=".75">
+    <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
 </svg>
