@@ -3,8 +3,8 @@
   <desc id="desc">A quiet pulse travels along a transparent line through a rotating benzene ring.</desc>
   <defs>
     <linearGradient id="g" x1="0" x2="1">
-      <stop offset="0" stop-color="#2f9189" stop-opacity="0"/>
-      <stop offset=".3" stop-color="#2f9189"/>
+      <stop offset="0" stop-color="#27877f" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#27877f"/>
       <stop offset=".58" stop-color="#7b74ad"/>
       <stop offset=".8" stop-color="#5b9a72"/>
       <stop offset="1" stop-color="#5b9a72" stop-opacity="0"/>
@@ -15,7 +15,7 @@
   <line x1="36" y1="26" x2="1164" y2="26" stroke="url(#g)" stroke-width="1.6" stroke-dasharray="10 15" opacity=".72">
     <animate attributeName="stroke-dashoffset" values="100;0" dur="4.5s" repeatCount="indefinite"/>
   </line>
-  <circle r="3.6" fill="#2f9189">
+  <circle r="3.6" fill="#27877f">
     <animateMotion dur="6s" repeatCount="indefinite"><mpath href="#route"/></animateMotion>
     <animate attributeName="opacity" values="0;.85;.85;0" keyTimes="0;.08;.92;1" dur="6s" repeatCount="indefinite"/>
   </circle>
@@ -24,7 +24,7 @@
     <animate attributeName="opacity" values="0;.75;.75;0" keyTimes="0;.08;.92;1" dur="6s" begin="-3s" repeatCount="indefinite"/>
   </circle>
   <g transform="translate(600 26)">
-    <polygon points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" fill="none" stroke="#2f9189" stroke-width="1.8" stroke-linejoin="round">
+    <polygon points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" fill="none" stroke="#27877f" stroke-width="1.8" stroke-linejoin="round">
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
     </polygon>
     <circle r="2.8" fill="#7b74ad">
