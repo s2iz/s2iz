@@ -1,154 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="282" viewBox="0 0 1200 282" role="img" aria-labelledby="title desc">
-  <title id="title">On the bench — Abdelrahman’s skills</title>
-  <desc id="desc">Animated periodic-table style tiles for Python, JavaScript, TypeScript, Node.js, Astro, discord.js, Telegram Bot API, REST APIs, Cloudflare, and Git and GitHub.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#05070d"/><stop offset=".55" stop-color="#07131d"/><stop offset="1" stop-color="#100a24"/>
-    </linearGradient>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#67e8f9" opacity=".13"/>
-    </pattern>
-    <clipPath id="clip"><rect x="8" y="8" width="1184" height="266" rx="26"/></clipPath>
-    <style>
-      text { font-family: Inter, Segoe UI, Helvetica Neue, Arial, sans-serif; }
-      .title { font-size: 25px; font-weight: 900; letter-spacing: 4px; fill: #f8fafc; }
-      .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 14px; fill: #94a3b8; }
-      .index { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 12px; font-weight: 700; fill: #64748b; }
-      .symbol { font-size: 30px; font-weight: 900; }
-      .skill { font-size: 16px; font-weight: 750; fill: #e2e8f0; }
-      .tile { animation: tileFloat 4.8s ease-in-out infinite; }
-      @keyframes tileFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
-    </style>
-  </defs>
-  <g clip-path="url(#clip)">
-    <rect x="8" y="8" width="1184" height="266" fill="url(#bg)"/>
-    <rect x="8" y="8" width="1184" height="266" fill="url(#dots)"/>
-    <path d="M-40 252 C180 190 310 282 520 226 S900 170 1240 238" fill="none" stroke="#155e75" stroke-width="2" stroke-dasharray="8 12" opacity=".55">
-      <animate attributeName="stroke-dashoffset" values="80;0" dur="4s" repeatCount="indefinite"/>
-    </path>
-    <text x="58" y="50" class="title">⬡ ON THE BENCH</text>
-    <text x="1142" y="50" text-anchor="end" class="sub">elements I build with</text>
-    
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="262" viewBox="0 0 1200 262" role="img" aria-labelledby="title desc">
+  <title id="title">On the bench — Abdelrahman's skills</title>
+  <desc id="desc">Transparent animated periodic-table style tiles for Python, JavaScript, TypeScript, Node.js, Astro, discord.js, Telegram Bot API, REST APIs, Cloudflare, and Git and GitHub.</desc>
+  <style>
+    text { font-family: Inter, Segoe UI, Helvetica Neue, Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 800; letter-spacing: 3.2px; fill: #5f7186; }
+    .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 13px; fill: #748397; }
+    .index { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 11px; font-weight: 650; fill: #748397; }
+    .symbol { font-size: 27px; font-weight: 820; }
+    .skill { font-size: 15px; font-weight: 680; fill: #5f7186; }
+    .tile { animation: tileFloat 6s ease-in-out infinite; }
+    @keyframes tileFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+  </style>
+  <text x="58" y="42" class="title">ON THE BENCH</text>
+  <text x="1142" y="42" text-anchor="end" class="sub">elements I build with</text>
+  
     <g class="tile" style="animation-delay:0.00s">
-      <rect x="58" y="88" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="58" y="88" width="204" height="74" rx="18" fill="none" stroke="#67e8f9" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="0.00s" repeatCount="indefinite"/>
+      <rect x="58" y="76" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="58" y="76" width="204" height="72" rx="14" fill="none" stroke="#2f9189" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="0.00s" repeatCount="indefinite"/>
       </rect>
-      <text x="80" y="112" class="index">01</text>
-      <text x="80" y="145" class="symbol" fill="#67e8f9">Py</text>
-      <text x="130" y="135" class="skill">Python</text>
-      <circle cx="246" cy="104" r="3.2" fill="#67e8f9">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>
+      <text x="78" y="99" class="index">01</text>
+      <text x="78" y="131" class="symbol" fill="#2f9189">Py</text>
+      <text x="128" y="121" class="skill">Python</text>
+      <circle cx="247" cy="91" r="2.6" fill="#2f9189">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="0.00s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <g class="tile" style="animation-delay:-0.32s">
-      <rect x="278" y="88" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="278" y="88" width="204" height="74" rx="18" fill="none" stroke="#facc15" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="-0.55s" repeatCount="indefinite"/>
+    <g class="tile" style="animation-delay:-0.40s">
+      <rect x="278" y="76" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="278" y="76" width="204" height="72" rx="14" fill="none" stroke="#a9823d" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="-0.70s" repeatCount="indefinite"/>
       </rect>
-      <text x="300" y="112" class="index">02</text>
-      <text x="300" y="145" class="symbol" fill="#facc15">JS</text>
-      <text x="350" y="135" class="skill">JavaScript</text>
-      <circle cx="466" cy="104" r="3.2" fill="#facc15">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.24s" repeatCount="indefinite"/>
+      <text x="298" y="99" class="index">02</text>
+      <text x="298" y="131" class="symbol" fill="#a9823d">JS</text>
+      <text x="348" y="121" class="skill">JavaScript</text>
+      <circle cx="467" cy="91" r="2.6" fill="#a9823d">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="-0.30s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <g class="tile" style="animation-delay:-0.64s">
-      <rect x="498" y="88" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="498" y="88" width="204" height="74" rx="18" fill="none" stroke="#60a5fa" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="-1.10s" repeatCount="indefinite"/>
+    <g class="tile" style="animation-delay:-0.80s">
+      <rect x="498" y="76" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="498" y="76" width="204" height="72" rx="14" fill="none" stroke="#5f7fb8" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="-1.40s" repeatCount="indefinite"/>
       </rect>
-      <text x="520" y="112" class="index">03</text>
-      <text x="520" y="145" class="symbol" fill="#60a5fa">Ts</text>
-      <text x="570" y="135" class="skill">TypeScript</text>
-      <circle cx="686" cy="104" r="3.2" fill="#60a5fa">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.48s" repeatCount="indefinite"/>
+      <text x="518" y="99" class="index">03</text>
+      <text x="518" y="131" class="symbol" fill="#5f7fb8">Ts</text>
+      <text x="568" y="121" class="skill">TypeScript</text>
+      <circle cx="687" cy="91" r="2.6" fill="#5f7fb8">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="-0.60s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <g class="tile" style="animation-delay:-0.96s">
-      <rect x="718" y="88" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="718" y="88" width="204" height="74" rx="18" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="-1.65s" repeatCount="indefinite"/>
+    <g class="tile" style="animation-delay:-1.20s">
+      <rect x="718" y="76" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="718" y="76" width="204" height="72" rx="14" fill="none" stroke="#5b9a72" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="-2.10s" repeatCount="indefinite"/>
       </rect>
-      <text x="740" y="112" class="index">04</text>
-      <text x="740" y="145" class="symbol" fill="#34d399">Nd</text>
-      <text x="790" y="135" class="skill">Node.js</text>
-      <circle cx="906" cy="104" r="3.2" fill="#34d399">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.72s" repeatCount="indefinite"/>
-      </circle>
-    </g>
-    <g class="tile" style="animation-delay:-1.28s">
-      <rect x="938" y="88" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="938" y="88" width="204" height="74" rx="18" fill="none" stroke="#f0abfc" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="-2.20s" repeatCount="indefinite"/>
-      </rect>
-      <text x="960" y="112" class="index">05</text>
-      <text x="960" y="145" class="symbol" fill="#f0abfc">As</text>
-      <text x="1010" y="135" class="skill">Astro</text>
-      <circle cx="1126" cy="104" r="3.2" fill="#f0abfc">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-0.96s" repeatCount="indefinite"/>
+      <text x="738" y="99" class="index">04</text>
+      <text x="738" y="131" class="symbol" fill="#5b9a72">Nd</text>
+      <text x="788" y="121" class="skill">Node.js</text>
+      <circle cx="907" cy="91" r="2.6" fill="#5b9a72">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="-0.90s" repeatCount="indefinite"/>
       </circle>
     </g>
     <g class="tile" style="animation-delay:-1.60s">
-      <rect x="58" y="180" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="58" y="180" width="204" height="74" rx="18" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="-2.75s" repeatCount="indefinite"/>
+      <rect x="938" y="76" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="938" y="76" width="204" height="72" rx="14" fill="none" stroke="#ad687c" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="-2.80s" repeatCount="indefinite"/>
       </rect>
-      <text x="80" y="204" class="index">06</text>
-      <text x="80" y="237" class="symbol" fill="#a78bfa">Djs</text>
-      <text x="130" y="227" class="skill">discord.js</text>
-      <circle cx="246" cy="196" r="3.2" fill="#a78bfa">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.20s" repeatCount="indefinite"/>
+      <text x="958" y="99" class="index">05</text>
+      <text x="958" y="131" class="symbol" fill="#ad687c">As</text>
+      <text x="1008" y="121" class="skill">Astro</text>
+      <circle cx="1127" cy="91" r="2.6" fill="#ad687c">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="-1.20s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <g class="tile" style="animation-delay:-1.92s">
-      <rect x="278" y="180" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="278" y="180" width="204" height="74" rx="18" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="-3.30s" repeatCount="indefinite"/>
+    <g class="tile" style="animation-delay:-2.00s">
+      <rect x="58" y="166" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="58" y="166" width="204" height="72" rx="14" fill="none" stroke="#7b74ad" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="-3.50s" repeatCount="indefinite"/>
       </rect>
-      <text x="300" y="204" class="index">07</text>
-      <text x="300" y="237" class="symbol" fill="#38bdf8">Tg</text>
-      <text x="350" y="227" class="skill" textLength="118" lengthAdjust="spacingAndGlyphs">Telegram Bot API</text>
-      <circle cx="466" cy="196" r="3.2" fill="#38bdf8">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.44s" repeatCount="indefinite"/>
+      <text x="78" y="189" class="index">06</text>
+      <text x="78" y="221" class="symbol" fill="#7b74ad">Djs</text>
+      <text x="128" y="211" class="skill">discord.js</text>
+      <circle cx="247" cy="181" r="2.6" fill="#7b74ad">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="-1.50s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <g class="tile" style="animation-delay:-2.24s">
-      <rect x="498" y="180" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="498" y="180" width="204" height="74" rx="18" fill="none" stroke="#67e8f9" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="-3.85s" repeatCount="indefinite"/>
+    <g class="tile" style="animation-delay:-2.40s">
+      <rect x="278" y="166" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="278" y="166" width="204" height="72" rx="14" fill="none" stroke="#5f7fb8" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="-4.20s" repeatCount="indefinite"/>
       </rect>
-      <text x="520" y="204" class="index">08</text>
-      <text x="520" y="237" class="symbol" fill="#67e8f9">Api</text>
-      <text x="570" y="227" class="skill">REST APIs</text>
-      <circle cx="686" cy="196" r="3.2" fill="#67e8f9">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.68s" repeatCount="indefinite"/>
+      <text x="298" y="189" class="index">07</text>
+      <text x="298" y="221" class="symbol" fill="#5f7fb8">Tg</text>
+      <text x="348" y="211" class="skill" textLength="118" lengthAdjust="spacingAndGlyphs">Telegram Bot API</text>
+      <circle cx="467" cy="181" r="2.6" fill="#5f7fb8">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="-1.80s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <g class="tile" style="animation-delay:-2.56s">
-      <rect x="718" y="180" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="718" y="180" width="204" height="74" rx="18" fill="none" stroke="#fb923c" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="-4.40s" repeatCount="indefinite"/>
+    <g class="tile" style="animation-delay:-2.80s">
+      <rect x="498" y="166" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="498" y="166" width="204" height="72" rx="14" fill="none" stroke="#2f9189" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="-4.90s" repeatCount="indefinite"/>
       </rect>
-      <text x="740" y="204" class="index">09</text>
-      <text x="740" y="237" class="symbol" fill="#fb923c">Cf</text>
-      <text x="790" y="227" class="skill">Cloudflare</text>
-      <circle cx="906" cy="196" r="3.2" fill="#fb923c">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-1.92s" repeatCount="indefinite"/>
+      <text x="518" y="189" class="index">08</text>
+      <text x="518" y="221" class="symbol" fill="#2f9189">Api</text>
+      <text x="568" y="211" class="skill">REST APIs</text>
+      <circle cx="687" cy="181" r="2.6" fill="#2f9189">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="-2.10s" repeatCount="indefinite"/>
       </circle>
     </g>
-    <g class="tile" style="animation-delay:-2.88s">
-      <rect x="938" y="180" width="204" height="74" rx="18" fill="#07131d" stroke="#1e3a4c" stroke-width="1.5"/>
-      <rect x="938" y="180" width="204" height="74" rx="18" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="90 466" opacity=".72">
-        <animate attributeName="stroke-dashoffset" values="556;0" dur="5.5s" begin="-4.95s" repeatCount="indefinite"/>
+    <g class="tile" style="animation-delay:-3.20s">
+      <rect x="718" y="166" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="718" y="166" width="204" height="72" rx="14" fill="none" stroke="#b06f45" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="-5.60s" repeatCount="indefinite"/>
       </rect>
-      <text x="960" y="204" class="index">10</text>
-      <text x="960" y="237" class="symbol" fill="#e2e8f0">Git</text>
-      <text x="1010" y="227" class="skill" textLength="118" lengthAdjust="spacingAndGlyphs">Git &amp; GitHub</text>
-      <circle cx="1126" cy="196" r="3.2" fill="#e2e8f0">
-        <animate attributeName="opacity" values=".25;1;.25" dur="2.4s" begin="-2.16s" repeatCount="indefinite"/>
+      <text x="738" y="189" class="index">09</text>
+      <text x="738" y="221" class="symbol" fill="#b06f45">Cf</text>
+      <text x="788" y="211" class="skill">Cloudflare</text>
+      <circle cx="907" cy="181" r="2.6" fill="#b06f45">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="-2.40s" repeatCount="indefinite"/>
       </circle>
     </g>
-  </g>
-  <rect x="8" y="8" width="1184" height="266" rx="26" fill="none" stroke="#1e3a4c" stroke-width="2"/>
+    <g class="tile" style="animation-delay:-3.60s">
+      <rect x="938" y="166" width="204" height="72" rx="14" fill="none" stroke="#8a97a8" stroke-width="1" opacity=".52"/>
+      <rect x="938" y="166" width="204" height="72" rx="14" fill="none" stroke="#5f7186" stroke-width="1.5" stroke-dasharray="76 476" opacity=".58">
+        <animate attributeName="stroke-dashoffset" values="552;0" dur="7s" begin="-6.30s" repeatCount="indefinite"/>
+      </rect>
+      <text x="958" y="189" class="index">10</text>
+      <text x="958" y="221" class="symbol" fill="#5f7186">Git</text>
+      <text x="1008" y="211" class="skill" textLength="118" lengthAdjust="spacingAndGlyphs">Git &amp; GitHub</text>
+      <circle cx="1127" cy="181" r="2.6" fill="#5f7186">
+        <animate attributeName="opacity" values=".25;.85;.25" dur="3.2s" begin="-2.70s" repeatCount="indefinite"/>
+      </circle>
+    </g>
 </svg>
