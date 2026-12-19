@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="308" viewBox="0 0 860 308" role="img" aria-labelledby="title desc">
+  <title id="title">The formula</title>
+  <desc id="desc">Python, JavaScript, TypeScript, Node.js, Astro, discord.js, Telegram Bot API, REST APIs, Cloudflare, and Git and GitHub.</desc>
+  <defs><style>
+      text { font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; }
+      .section-no { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 19px; font-weight: 800; letter-spacing: 2px; fill: #1f7a4a; }
+      .section-title { font-size: 31px; font-weight: 800; letter-spacing: -.4px; fill: #526b86; }
+      .section-note { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 17px; fill: #6d8097; }
+      .card-title { font-size: 28px; font-weight: 800; letter-spacing: -.3px; fill: #526b86; }
+      .card-desc { font-size: 23px; font-weight: 550; fill: #6d8097; }
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 17px; font-weight: 800; fill: #1f7a4a; }
+      .small { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace; font-size: 16px; fill: #6d8097; }
+      
+    </style></defs>
+  
+  <text x="28" y="42" class="section-no">02</text>
+  <text x="86" y="45" class="section-title">The formula</text>
+  <text x="832" y="42" text-anchor="end" class="section-note">99.1% pure code</text>
+  <line x1="28" y1="64" x2="832" y2="64" stroke="#91a2b5" stroke-width="1.4" stroke-dasharray="2 9" opacity=".55"/>
+  <circle cx="28" cy="64" r="3.5" fill="#2f9e63">
+    <animate attributeName="cx" values="28;832;28" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;.9;.9;0" keyTimes="0;.05;.95;1" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  
+  <g>
+    <rect x="28" y="88" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M42 90 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="3.0s" repeatCount="indefinite"/>
+    </path>
+    <text x="42" y="115" class="small">01</text>
+    <text x="42" y="147" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">Py</text>
+    <text x="42" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">Python</text>
+  </g>
+  <g>
+    <rect x="192" y="88" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M206 90 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="3.22s" repeatCount="indefinite"/>
+    </path>
+    <text x="206" y="115" class="small">02</text>
+    <text x="206" y="147" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">JS</text>
+    <text x="206" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">JavaScript</text>
+  </g>
+  <g>
+    <rect x="356" y="88" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M370 90 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="3.44s" repeatCount="indefinite"/>
+    </path>
+    <text x="370" y="115" class="small">03</text>
+    <text x="370" y="147" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">Ts</text>
+    <text x="370" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">TypeScript</text>
+  </g>
+  <g>
+    <rect x="520" y="88" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M534 90 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="3.66s" repeatCount="indefinite"/>
+    </path>
+    <text x="534" y="115" class="small">04</text>
+    <text x="534" y="147" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">Nd</text>
+    <text x="534" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">Node.js</text>
+  </g>
+  <g>
+    <rect x="684" y="88" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M698 90 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="3.88s" repeatCount="indefinite"/>
+    </path>
+    <text x="698" y="115" class="small">05</text>
+    <text x="698" y="147" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">As</text>
+    <text x="698" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">Astro</text>
+  </g>
+  <g>
+    <rect x="28" y="192" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M42 194 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="4.1s" repeatCount="indefinite"/>
+    </path>
+    <text x="42" y="219" class="small">06</text>
+    <text x="42" y="251" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">Djs</text>
+    <text x="42" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">discord.js</text>
+  </g>
+  <g>
+    <rect x="192" y="192" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M206 194 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="4.32s" repeatCount="indefinite"/>
+    </path>
+    <text x="206" y="219" class="small">07</text>
+    <text x="206" y="251" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">Tg</text>
+    <text x="206" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">Telegram API</text>
+  </g>
+  <g>
+    <rect x="356" y="192" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M370 194 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="4.54s" repeatCount="indefinite"/>
+    </path>
+    <text x="370" y="219" class="small">08</text>
+    <text x="370" y="251" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">Api</text>
+    <text x="370" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">REST APIs</text>
+  </g>
+  <g>
+    <rect x="520" y="192" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M534 194 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="4.76s" repeatCount="indefinite"/>
+    </path>
+    <text x="534" y="219" class="small">09</text>
+    <text x="534" y="251" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">Cf</text>
+    <text x="534" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">Cloudflare</text>
+  </g>
+  <g>
+    <rect x="684" y="192" width="148" height="88" rx="14" fill="#2f9e63" fill-opacity=".045" stroke="#71869c" stroke-opacity=".45" stroke-width="1.3"/>
+    <path d="M698 194 h44" stroke="#2f9e63" stroke-width="3" stroke-linecap="round" opacity=".75">
+      <animate attributeName="opacity" values=".35;.9;.35" dur="4.98s" repeatCount="indefinite"/>
+    </path>
+    <text x="698" y="219" class="small">10</text>
+    <text x="698" y="251" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="29" font-weight="800" fill="#1f7a4a">Git</text>
+    <text x="698" y="272" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" font-size="16.5" font-weight="650" fill="#6d8097">Git &amp; GitHub</text>
+  </g>
+</svg>
